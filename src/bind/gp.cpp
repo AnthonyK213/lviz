@@ -60,6 +60,7 @@ void lviz::bind::BindGP(lua_State *L) {
       .addFunction("Crossed", &gp::VecCrossed)
       .addFunction("Angle", &gp::VecAngle)
       .addFunction("AngleWithRef", &gp::VecAngleWithRef)
+      .addFunction("Normalized", &gp::VecNormalized)
       .endClass()
       .beginClass<gp::Ax1>("Ax1")
       .addConstructor<void(), void(const gp::Pnt &, const gp::Vec &)>()

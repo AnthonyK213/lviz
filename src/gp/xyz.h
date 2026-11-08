@@ -27,6 +27,8 @@ glm::f32 VecAngle(const Vec &a, const Vec &b);
 
 glm::f32 VecAngleWithRef(const Vec &a, const Vec &b, const Vec &ref);
 
+Vec VecNormalized(const Vec &a);
+
 } // namespace gp
 } // namespace lviz
 

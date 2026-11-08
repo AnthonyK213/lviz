@@ -112,6 +112,10 @@ function lviz.gp.Vec:Angle(other) end
 ---@return number
 function lviz.gp.Vec:AngleWithRef(other, ref) end
 
+---
+---@return lviz.gp.Vec
+function lviz.gp.Vec:Normalized() end
+
 ---@class lviz.gp.Ax1
 ---@overload fun():lviz.gp.Ax1
 ---@overload fun(location: lviz.gp.Pnt, direction: lviz.gp.Vec):lviz.gp.Ax1

@@ -49,5 +49,9 @@ glm::f32 VecAngleWithRef(const Vec &a, const Vec &b, const Vec &ref) {
   return (glm::dot(normal, ref) > 0.0f) ? angle : -angle;
 }
 
+Vec VecNormalized(const Vec &a) {
+  return glm::normalize(a);
+}
+
 } // namespace gp
 } // namespace lviz
