@@ -20,7 +20,7 @@ glm::f32 TrimmedCurve::T1() const {
 
 gp::Pnt TrimmedCurve::Value(glm::f32 t) const {
   if (!Contains(t))
-    return gp::UnsetXYZ();
+    return gp::VecUnset();
   return crv_->Value(t);
 }
 

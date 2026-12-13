@@ -6,16 +6,11 @@
 namespace lviz {
 namespace gp {
 
-using Pnt = glm::vec3;
 using Vec = glm::vec3;
 
-const glm::vec3 &UnsetXYZ();
+const Vec &VecUnset();
 
-bool IsUnsetXYZ(const glm::vec3 &xyz);
-
-glm::f32 PntDistance(const Pnt &a, const Pnt &b);
-
-glm::f32 PntDistance2(const Pnt &a, const Pnt &b);
+bool VecIsUnset(const Vec &vec);
 
 glm::f32 VecMagnitude(const Vec &a);
 
@@ -28,6 +23,22 @@ glm::f32 VecAngle(const Vec &a, const Vec &b);
 glm::f32 VecAngleWithRef(const Vec &a, const Vec &b, const Vec &ref);
 
 Vec VecNormalized(const Vec &a);
+
+Vec VecAdded(const Vec &a, const Vec &b);
+
+Vec VecSubtracted(const Vec &a, const Vec &b);
+
+Vec VecMultiplied(const Vec &a, glm::f32 scale);
+
+Vec VecDivided(const Vec &a, glm::f32 scale);
+
+Vec VecNegated(const Vec &a);
+
+using Pnt = Vec;
+
+glm::f32 PntDistance(const Pnt &a, const Pnt &b);
+
+glm::f32 PntDistance2(const Pnt &a, const Pnt &b);
 
 } // namespace gp
 } // namespace lviz

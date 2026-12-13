@@ -4,22 +4,13 @@
 namespace lviz {
 namespace gp {
 
-const glm::vec3 &UnsetXYZ() {
+const glm::vec3 &VecUnset() {
   static glm::vec3 unset{util::Math::UnsetFloat()};
   return unset;
 }
 
-bool IsUnsetXYZ(const glm::vec3 &xyz) {
+bool VecIsUnset(const glm::vec3 &xyz) {
   return glm::any(glm::isnan(xyz));
-}
-
-glm::f32 PntDistance(const Pnt &a, const Pnt &b) {
-  return glm::distance(a, b);
-}
-
-glm::f32 PntDistance2(const Pnt &a, const Pnt &b) {
-  glm::vec3 v = a - b;
-  return glm::dot(v, v);
 }
 
 glm::f32 VecMagnitude(const Vec &a) {
@@ -51,6 +42,35 @@ glm::f32 VecAngleWithRef(const Vec &a, const Vec &b, const Vec &ref) {
 
 Vec VecNormalized(const Vec &a) {
   return glm::normalize(a);
+}
+
+Vec VecAdded(const Vec &a, const Vec &b) {
+  return a + b;
+}
+
+Vec VecSubtracted(const Vec &a, const Vec &b) {
+  return a - b;
+}
+
+Vec VecMultiplied(const Vec &a, glm::f32 scale) {
+  return a * scale;
+}
+
+Vec VecDivided(const Vec &a, glm::f32 scale) {
+  return a / scale;
+}
+
+Vec VecNegated(const Vec &a) {
+  return -a;
+}
+
+glm::f32 PntDistance(const Pnt &a, const Pnt &b) {
+  return glm::distance(a, b);
+}
+
+glm::f32 PntDistance2(const Pnt &a, const Pnt &b) {
+  glm::vec3 v = a - b;
+  return glm::dot(v, v);
 }
 
 } // namespace gp

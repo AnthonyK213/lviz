@@ -22,7 +22,7 @@ glm::f32 Line::T1() const {
 
 gp::Pnt Line::Value(glm::f32 t) const {
   if (!Contains(t))
-    return gp::UnsetXYZ();
+    return gp::VecUnset();
   return vertices_[0].coord * (1.0f - t) + vertices_[1].coord * t;
 }
 

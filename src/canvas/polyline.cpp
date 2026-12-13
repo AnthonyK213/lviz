@@ -27,7 +27,7 @@ glm::f32 Polyline::T1() const {
 
 gp::Pnt Polyline::Value(glm::f32 t) const {
   if (!Contains(t))
-    return gp::UnsetXYZ();
+    return gp::VecUnset();
 
   glm::f32 t_i = std::floor(t);
   glm::f32 t_f = t - t_i;
